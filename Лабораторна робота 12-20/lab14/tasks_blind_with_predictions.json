@@ -1,0 +1,522 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_01.jpg",
+      "filename": "blind_01.jpg",
+      "size_kb": "63.9 KB",
+      "dimensions": "500x375 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.7767,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_02.jpg",
+      "filename": "blind_02.jpg",
+      "size_kb": "54.8 KB",
+      "dimensions": "500x334 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_03.jpg",
+      "filename": "blind_03.jpg",
+      "size_kb": "22.3 KB",
+      "dimensions": "500x333 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9989,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_04.jpg",
+      "filename": "blind_04.jpg",
+      "size_kb": "28.1 KB",
+      "dimensions": "333x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9998,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_05.jpg",
+      "filename": "blind_05.jpg",
+      "size_kb": "45.2 KB",
+      "dimensions": "500x440 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9996,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_06.jpg",
+      "filename": "blind_06.jpg",
+      "size_kb": "36.3 KB",
+      "dimensions": "333x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9969,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_07.jpg",
+      "filename": "blind_07.jpg",
+      "size_kb": "49.5 KB",
+      "dimensions": "500x334 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_08.jpg",
+      "filename": "blind_08.jpg",
+      "size_kb": "67.5 KB",
+      "dimensions": "500x334 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_09.jpg",
+      "filename": "blind_09.jpg",
+      "size_kb": "50.7 KB",
+      "dimensions": "500x376 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_10.jpg",
+      "filename": "blind_10.jpg",
+      "size_kb": "66.2 KB",
+      "dimensions": "420x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_11.jpg",
+      "filename": "blind_11.jpg",
+      "size_kb": "57.0 KB",
+      "dimensions": "375x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_12.jpg",
+      "filename": "blind_12.jpg",
+      "size_kb": "28.6 KB",
+      "dimensions": "311x320 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9922,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_13.jpg",
+      "filename": "blind_13.jpg",
+      "size_kb": "36.3 KB",
+      "dimensions": "500x333 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_14.jpg",
+      "filename": "blind_14.jpg",
+      "size_kb": "28.0 KB",
+      "dimensions": "333x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9985,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_15.jpg",
+      "filename": "blind_15.jpg",
+      "size_kb": "44.4 KB",
+      "dimensions": "500x281 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_16.jpg",
+      "filename": "blind_16.jpg",
+      "size_kb": "23.7 KB",
+      "dimensions": "333x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9994,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_17.jpg",
+      "filename": "blind_17.jpg",
+      "size_kb": "29.4 KB",
+      "dimensions": "335x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9925,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_18.jpg",
+      "filename": "blind_18.jpg",
+      "size_kb": "81.0 KB",
+      "dimensions": "700x496 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 0.9944,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Кіт"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_19.jpg",
+      "filename": "blind_19.jpg",
+      "size_kb": "82.0 KB",
+      "dimensions": "382x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=images/blind_20.jpg",
+      "filename": "blind_20.jpg",
+      "size_kb": "69.1 KB",
+      "dimensions": "333x500 px"
+    },
+    "predictions": [
+      {
+        "model_version": "resnet18-cats-dogs-v1",
+        "score": 1.0,
+        "result": [
+          {
+            "from_name": "choice",
+            "to_name": "image",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "Собака"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
